@@ -1,0 +1,1106 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FocusUp · Arquitetura de Vendas 24h no WhatsApp com IA e CRM</title>
+  <meta
+    name="description"
+    content="Arquitetura comercial completa no ar em 48h: Vitrine Digital inclusa, agente de vendas IA 24h no WhatsApp com PIX automático e Central CRM de recompra."
+  />
+  <meta name="theme-color" content="#F3F7FF" />
+  <link rel="icon" type="image/svg+xml" href="./assets/logo-focusup-icon.svg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo principal</a>
+
+  <!-- Navbar limpa que se transforma em pílula branca flutuante ao rolar -->
+  <header class="site-header" id="site-header">
+    <div class="header-pill" id="header-pill">
+      <a class="brand-link" href="#topo" aria-label="FocusUp, voltar ao início">
+        <img
+          src="./assets/logo-focusup-icon.svg"
+          alt=""
+          aria-hidden="true"
+          width="32"
+          height="32"
+          decoding="sync"
+        />
+        <span class="brand-wordmark">focus<strong>up</strong></span>
+      </a>
+
+      <nav class="site-nav" aria-label="Navegação principal">
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#robo-24h">Agente IA 24h</a>
+        <a href="#vitrines">Vitrines</a>
+        <a href="#crm">CRM</a>
+        <a href="#planos">Planos</a>
+        <a href="#duvidas">Dúvidas</a>
+      </nav>
+
+      <div class="header-actions">
+        <a
+          class="btn-nav-outline"
+          href="https://wa.me/5562992970396"
+          data-wa-cta="navbar"
+          data-wa-message="Olá! Quero ver a arquitetura da FocusUp (Vitrine + Agente IA 24h + CRM) operando ao vivo para minha empresa."
+        >
+          Solicitar demo
+        </a>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+          aria-label="Abrir menu de navegação"
+        >
+          <span class="menu-toggle-bar"></span>
+          <span class="menu-toggle-bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Menu móvel -->
+  <div class="mobile-drawer" id="mobile-drawer" hidden>
+    <div class="mobile-drawer-backdrop" data-close-drawer></div>
+    <div class="mobile-drawer-panel" role="dialog" aria-modal="true" aria-label="Menu principal">
+      <div class="mobile-drawer-head">
+        <a class="brand-link" href="#topo" data-close-drawer>
+          <img src="./assets/logo-focusup-icon.svg" alt="" aria-hidden="true" width="30" height="30" />
+          <span class="brand-wordmark">focus<strong>up</strong></span>
+        </a>
+        <button type="button" class="drawer-close" id="drawer-close" aria-label="Fechar menu">
+          Fechar
+        </button>
+      </div>
+
+      <nav class="mobile-drawer-links" aria-label="Navegação móvel">
+        <a href="#como-funciona" data-close-drawer>Como funciona</a>
+        <a href="#robo-24h" data-close-drawer>Agente IA 24h</a>
+        <a href="#fotos-ia" data-close-drawer>Estúdio IA</a>
+        <a href="#vitrines" data-close-drawer>Vitrines</a>
+        <a href="#crm" data-close-drawer>Central CRM</a>
+        <a href="#planos" data-close-drawer>Planos</a>
+        <a href="#duvidas" data-close-drawer>Dúvidas</a>
+      </nav>
+
+      <a
+        class="btn-volt mobile-drawer-cta"
+        href="https://wa.me/5562992970396"
+        data-wa-cta="mobile-drawer"
+        data-wa-message="Olá! Quero ver a arquitetura da FocusUp (Vitrine + Agente IA 24h + CRM) operando ao vivo para minha empresa."
+      >
+        <span>Ver sistema operando ao vivo</span>
+        <span class="btn-volt-circle" aria-hidden="true">→</span>
+      </a>
+    </div>
+  </div>
+
+  <main id="conteudo-principal">
+    <!-- ================================================================
+         SEÇÃO 1 · HERO CLARO LUMINOSO + MARQUEE INFINITO
+    ================================================================ -->
+    <section class="section-hero" id="topo">
+      <!-- Marca d'água monumental e arcos arquitetônicos -->
+      <div class="hero-watermark" aria-hidden="true">FOCUSUP</div>
+      <div class="hero-arcs" aria-hidden="true"></div>
+
+      <!-- Foto real do MacBook integrada suavemente à direita (sem caixa dura) -->
+      <div class="hero-media-desktop" aria-hidden="true">
+        <img
+          src="./assets/hero-macbook-vitrine.webp"
+          alt=""
+          width="1376"
+          height="768"
+          loading="eager"
+          fetchpriority="high"
+          decoding="sync"
+        />
+        <div class="hero-media-blend"></div>
+      </div>
+
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <div class="hero-badge hero-reveal" style="--d: 0ms">
+            <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M8 1.5L9.55 6.45L14.5 8L9.55 9.55L8 14.5L6.45 9.55L1.5 8L6.45 6.45L8 1.5Z" stroke="#1B57FF" stroke-width="1.4" stroke-linejoin="round" />
+            </svg>
+            <span>ARQUITETURA COMERCIAL IA · NO AR EM 48H</span>
+          </div>
+
+          <h1 class="hero-title hero-reveal" style="--d: 55ms">
+            Vitrine, agente IA<br />
+            com PIX e CRM rodando<br />
+            <span class="accent-light">na sua operação em 48h.</span>
+          </h1>
+
+          <p class="hero-sub hero-reveal" style="--d: 110ms">
+            Infraestrutura completa para empresas que vendem pelo WhatsApp: o cliente escolhe na vitrine, o agente responde e envia o PIX na hora, e o CRM organiza a recompra após o pico de dezembro.
+          </p>
+
+          <div class="hero-actions hero-reveal" style="--d: 160ms">
+            <a
+              class="btn-volt"
+              href="https://wa.me/5562992970396"
+              data-wa-cta="hero"
+              data-wa-message="Olá! Quero ver a demonstração da arquitetura FocusUp (Vitrine + Agente IA 24h + CRM) para minha operação."
+            >
+              <span>Ver demonstração no WhatsApp</span>
+              <span class="btn-volt-circle" aria-hidden="true">→</span>
+            </a>
+
+            <a class="btn-ghost-light" href="#como-funciona">
+              Ver como funciona
+            </a>
+          </div>
+
+          <p class="hero-micro hero-reveal" style="--d: 210ms">
+            Sem comissão por venda · Implantação assistida pela nossa engenharia · Base 100% sua
+          </p>
+        </div>
+
+        <!-- Exibição limpa do MacBook no mobile -->
+        <div class="hero-media-mobile">
+          <img
+            src="./assets/hero-macbook-vitrine.webp"
+            alt="Notebook exibindo vitrine digital da arquitetura FocusUp com navegação limpa"
+            width="1376"
+            height="768"
+            loading="eager"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- Marquee infinito limpo -->
+    <div class="marquee-strip" aria-label="Destaques incluídos na arquitetura FocusUp">
+      <div class="marquee-track">
+        <div class="marquee-group">
+          <span>Vitrine Digital Inclusa</span>
+          <span class="marquee-dot" aria-hidden="true">·</span>
+          <span>Agente IA 24h no WhatsApp</span>
+          <span class="marquee-dot" aria-hidden="true">·</span>
+          <span>Cobrança PIX Automática</span>
+          <span class="marquee-dot" aria-hidden="true">·</span>
+          <span>Central CRM de Recompra</span>
+          <span class="marquee-dot" aria-hidden="true">·</span>
+          <span>Acelerador Visual com IA</span>
+          <span class="marquee-dot" aria-hidden="true">·</span>
+          <span>Implantação em 48h</span>
+          <span class="marquee-dot" aria-hidden="true">·</span>
+        </div>
+        <div class="marquee-group" aria-hidden="true">
+          <span>Vitrine Digital Inclusa</span>
+          <span class="marquee-dot">·</span>
+          <span>Agente IA 24h no WhatsApp</span>
+          <span class="marquee-dot">·</span>
+          <span>Cobrança PIX Automática</span>
+          <span class="marquee-dot">·</span>
+          <span>Central CRM de Recompra</span>
+          <span class="marquee-dot">·</span>
+          <span>Acelerador Visual com IA</span>
+          <span class="marquee-dot">·</span>
+          <span>Implantação em 48h</span>
+          <span class="marquee-dot">·</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ================================================================
+         SEÇÃO 2 · 4 PILARES RÁPIDOS (BRANCO PURO)
+    ================================================================ -->
+    <section class="section-white section-pillars">
+      <div class="container">
+        <div class="section-head-center">
+          <h2 class="section-title">
+            Engenharia invisível.<br />
+            <span class="accent-light">Operação no automático.</span>
+          </h2>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card">
+            <span class="pillar-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                <circle cx="12" cy="12" r="8.5" stroke="#1B57FF" stroke-width="1.8" />
+                <path d="M12 7.5V12L15 13.8" stroke="#1B57FF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </span>
+            <h3>No ar em até 48h úteis</h3>
+            <p>Sua equipe não trava dezembro configurando ferramentas. Nossa engenharia entrega a arquitetura pronta para rodar.</p>
+          </article>
+
+          <article class="pillar-card">
+            <span class="pillar-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                <rect x="4" y="4" width="16" height="16" rx="3.5" stroke="#1B57FF" stroke-width="1.8" />
+                <path d="M8.5 12L10.9 14.4L15.8 9.5" stroke="#1B57FF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </span>
+            <h3>Cadastro inicial feito por nós</h3>
+            <p>Estruturamos seus primeiros 30 ou 70 produtos campeões para sua operação abrir convertendo desde o primeiro dia.</p>
+          </article>
+
+          <article class="pillar-card">
+            <span class="pillar-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                <path d="M12 20.5C16.694 20.5 20.5 16.694 20.5 12C20.5 7.306 16.694 3.5 12 3.5C7.306 3.5 3.5 7.306 3.5 12C3.5 13.62 3.95 15.13 4.74 16.42L3.8 20.2L7.68 19.29C8.96 20.06 10.43 20.5 12 20.5Z" stroke="#1B57FF" stroke-width="1.8" stroke-linejoin="round" />
+                <path d="M9.5 12H14.5M12 9.5V14.5" stroke="#1B57FF" stroke-width="1.8" stroke-linecap="round" />
+              </svg>
+            </span>
+            <h3>Agente IA 24h com PIX</h3>
+            <p>Responde dúvidas no pico, à noite e no domingo em segundos e envia a cobrança PIX dentro da própria conversa.</p>
+          </article>
+
+          <article class="pillar-card">
+            <span class="pillar-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                <path d="M4.5 15.5L9.5 10.5L13.2 14.2L19.5 7.8" stroke="#1B57FF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                <path d="M15.5 7.8H19.5V11.8" stroke="#1B57FF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </span>
+            <h3>Central CRM de Recompra</h3>
+            <p>Registra cada contato e pedido para você reativar a base de dezembro em janeiro e nos meses seguintes sem depender só de anúncios.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         SEÇÃO 3 · PASSO A PASSO EM 3 ETAPAS (NÉVOA AZUL-GELO)
+    ================================================================ -->
+    <section class="section-tint section-steps" id="como-funciona">
+      <div class="section-arcs section-arcs-light" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-head-center">
+          <p class="kicker kicker-blue">COMO FUNCIONA</p>
+          <h2 class="section-title">
+            Três etapas objetivas.<br />
+            <span class="accent-light">Sistema no ar em 48h.</span>
+          </h2>
+        </div>
+
+        <ol class="steps-grid">
+          <li class="step-card">
+            <span class="step-num">01</span>
+            <h3>Diagnóstico e envio do catálogo</h3>
+            <p>Você chama no WhatsApp, define regras comerciais e envia a logo e os produtos campeões da sua operação.</p>
+          </li>
+
+          <li class="step-card">
+            <span class="step-num">02</span>
+            <h3>Engenharia e ativação em 48h</h3>
+            <p>Configuramos a Vitrine Digital com sua identidade, treinamos o agente IA com seu PIX e estruturamos a Central CRM.</p>
+          </li>
+
+          <li class="step-card">
+            <span class="step-num">03</span>
+            <h3>Operação 24h e base própria ativa</h3>
+            <p>Você divulga o link na bio, nos Stories e em campanhas. Os pedidos chegam estruturados e cada cliente entra no funil de recompra.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         SEÇÃO 4 · CORTE ESCURO PROFUNDO 01 / AGENTE IA NO WHATSAPP
+    ================================================================ -->
+    <section class="section-dark section-robo" id="robo-24h">
+      <div class="section-arcs section-arcs-dark" aria-hidden="true"></div>
+      <div class="container robo-grid">
+        <div class="robo-copy">
+          <p class="kicker kicker-volt">01 / AGENTE IA NO WHATSAPP</p>
+
+          <div class="robo-identity-lockup">
+            <div class="robo-avatar-ring">
+              <img
+                src="./assets/avatar-atendente-ia.webp"
+                alt="Retrato da especialista de atendimento IA 24h da FocusUp"
+                width="124"
+                height="124"
+                loading="eager"
+              />
+            </div>
+
+            <h2 class="section-title-dark">
+              Catálogo comum para na porta.<br />
+              <span class="accent-dark">O nosso fecha o pedido.</span>
+            </h2>
+          </div>
+
+          <p class="section-sub-dark">
+            Catálogo passivo joga o comprador num WhatsApp fechado e a intenção esfria até o dia seguinte. O agente IA da FocusUp responde na hora, às 22h ou no domingo, e gera o PIX na mesma conversa.
+          </p>
+
+          <ul class="robo-bullets">
+            <li>
+              <strong>Responde dúvidas comerciais em segundos:</strong> disponibilidade, variações, frete, retirada e troca sem fila de espera.
+            </li>
+            <li>
+              <strong>Envia PIX ou link de pagamento na conversa:</strong> o cliente paga no momento exato da decisão, mesmo fora do expediente.
+            </li>
+            <li>
+              <strong>Transfere para sua equipe com 1 clique:</strong> atendimento humano assume instantaneamente quando a negociação exigir consultoria.
+            </li>
+          </ul>
+
+          <div class="robo-cta-wrap">
+            <a
+              class="btn-volt"
+              href="https://wa.me/5562992970396"
+              data-wa-cta="robo"
+              data-wa-message="Olá! Quero ver o agente IA 24h da FocusUp funcionando no WhatsApp."
+            >
+              <span>Ver o agente operando no WhatsApp</span>
+              <span class="btn-volt-circle" aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Mockup de iPhone realista inclinado mostrando fechamento às 22h14 -->
+        <div class="robo-phone-stage" aria-label="Ilustração de atendimento 24h às 22h14 em operação comercial">
+          <div class="iphone-frame">
+            <div class="iphone-notch" aria-hidden="true"></div>
+            <div class="iphone-status">
+              <span>22:14</span>
+              <span class="iphone-demo-tag">Exemplo ilustrativo</span>
+            </div>
+
+            <div class="wa-topbar">
+              <span class="wa-back" aria-hidden="true">←</span>
+              <img
+                src="./assets/avatar-atendente-ia.webp"
+                alt=""
+                aria-hidden="true"
+                width="36"
+                height="36"
+                class="wa-avatar-sm"
+                loading="eager"
+              />
+              <div class="wa-contact">
+                <strong>Atendimento IA · FocusUp</strong>
+                <span>online agora</span>
+              </div>
+            </div>
+
+            <div class="wa-chat-canvas">
+              <div class="wa-date-pill">Hoje · 22:14 · Fora do expediente</div>
+
+              <div class="wa-msg wa-msg-in">
+                <p>Oi! Tem o Kit Perfume Oud 100ml disponível? Entrega amanhã?</p>
+                <span class="wa-time">22:14</span>
+              </div>
+
+              <div class="wa-msg wa-msg-out">
+                <p>
+                  Olá! Temos pronta entrega sim. Enviamos amanhã por motoboy ou retirada no balcão. Seu pedido ficou em <strong>R$ 249,00</strong>. Segue o PIX copia e cola para reservar seu estoque agora.
+                </p>
+                <div class="wa-pix-chip">
+                  <span>PIX copia e cola · R$ 249,00</span>
+                  <strong>pix@suaempresa.com.br</strong>
+                </div>
+                <span class="wa-time">22:14 ✓✓</span>
+              </div>
+
+              <div class="wa-msg wa-msg-in wa-msg-in-short">
+                <p>Perfeito, PIX enviado! Obrigado.</p>
+                <span class="wa-time">22:16</span>
+              </div>
+
+              <div class="wa-crm-pill">
+                <span class="wa-green-dot" aria-hidden="true"></span>
+                <span>Registrado no CRM · Pedido pago · Recompra janeiro</span>
+              </div>
+            </div>
+
+            <div class="wa-input-bar" aria-hidden="true">
+              <span>Mensagem</span>
+              <span class="wa-send-dot">✓</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         SEÇÃO 5 · CLARA 02 / ACELERADOR VISUAL COM IA (SLIDER ANTES/DEPOIS)
+    ================================================================ -->
+    <section class="section-white section-photos" id="fotos-ia">
+      <div class="container photos-grid">
+        <div class="photos-copy">
+          <p class="kicker kicker-blue">02 / ACELERADOR VISUAL COM IA</p>
+          <h2 class="section-title">
+            Foto de celular.<br />
+            <span class="accent-light">Presença de estúdio.</span>
+          </h2>
+
+          <p class="section-sub">
+            Sua equipe não precisa esperar ensaio fotográfico para elevar a percepção da vitrine no pico de dezembro. No Plano Completo, o Acelerador Visual com IA transforma fotos comuns dos seus produtos campeões em imagens limpas de catálogo, seja em moda, cosméticos, acessórios ou varejo.
+          </p>
+
+          <ul class="photos-points">
+            <li>Iluminação e fundo limpo que elevam o valor percebido do produto</li>
+            <li>Entrega acelerada para campanhas de fim de ano e lançamentos</li>
+            <li>Integrado sem custo adicional na mensalidade do Plano Completo</li>
+          </ul>
+
+          <div class="photos-cta-wrap">
+            <a
+              class="btn-volt"
+              href="https://wa.me/5562992970396"
+              data-wa-cta="fotos-ia"
+              data-wa-message="Olá! Quero conhecer o Plano Completo da FocusUp com o Acelerador Visual com IA."
+            >
+              <span>Ver padrão visual no WhatsApp</span>
+              <span class="btn-volt-circle" aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Comparador interativo arrastável Antes / Depois -->
+        <div class="ba-column">
+          <div
+            class="ba-slider"
+            id="ba-slider"
+            style="--split: 50%;"
+            aria-label="Comparador interativo entre foto de celular e estúdio FocusUp"
+          >
+            <img
+              class="ba-img ba-img-after"
+              src="./assets/foto-depois-estudio.webp"
+              alt="Produto de varejo com tratamento limpo de estúdio FocusUp"
+              width="880"
+              height="1179"
+              loading="eager"
+              draggable="false"
+            />
+            <img
+              class="ba-img ba-img-before"
+              src="./assets/foto-antes-celular.webp"
+              alt="Mesmo produto de varejo fotografado com celular no ponto de venda"
+              width="880"
+              height="1179"
+              loading="eager"
+              draggable="false"
+            />
+
+            <span class="ba-tag ba-tag-left">Foto de celular</span>
+            <span class="ba-tag ba-tag-right">Estúdio FocusUp</span>
+
+            <div class="ba-divider" aria-hidden="true">
+              <span class="ba-handle">
+                <svg width="18" height="18" viewBox="0 0 20 20" fill="none">
+                  <path d="M7 6L3 10L7 14M13 6L17 10L13 14" stroke="#0A1633" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+            </div>
+
+            <input
+              type="range"
+              class="ba-range"
+              id="ba-range"
+              min="5"
+              max="95"
+              value="50"
+              aria-label="Arraste para comparar foto de celular à esquerda e estúdio FocusUp à direita"
+            />
+          </div>
+
+          <p class="ba-hint">Arraste a barra para comparar · Exemplo real em produto de varejo</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         SEÇÃO 6 · CORTE ESCURO PROFUNDO 03 / VITRINES MULTI-NICHOS
+    ================================================================ -->
+    <section class="section-dark section-gallery" id="vitrines">
+      <div class="section-arcs section-arcs-dark" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-head-center">
+          <p class="kicker kicker-volt">03 / VITRINES MULTI-NICHOS</p>
+          <h2 class="section-title-dark">
+            Arquitetura inclusa.<br />
+            <span class="accent-dark">Identidade 100% sua.</span>
+          </h2>
+          <p class="section-sub-dark section-sub-center">
+            Experiência de e-commerce ágil no celular, adaptada ao modelo de venda de cada segmento comercial.
+          </p>
+        </div>
+      </div>
+
+      <div class="gallery-stage-outer">
+        <!-- Prévias borradas laterais estilo Bcommercy -->
+        <div class="gallery-ghost gallery-ghost-left" id="gallery-ghost-left" aria-hidden="true"></div>
+        <div class="gallery-ghost gallery-ghost-right" id="gallery-ghost-right" aria-hidden="true"></div>
+
+        <div class="container gallery-stage-wrap">
+          <button
+            type="button"
+            class="gallery-arrow gallery-arrow-prev"
+            id="gallery-prev"
+            aria-label="Ver vitrine anterior"
+          >
+            ←
+          </button>
+
+          <article class="gallery-card" id="gallery-card" aria-live="polite">
+            <!-- Esquerda: Mockup limpo da vitrine do segmento ativo -->
+            <div class="gallery-preview-col">
+              <div class="vitrine-mock" id="vitrine-mock" data-niche="moda-calcados">
+                <!-- Preenchido e atualizado pelo app.js -->
+              </div>
+            </div>
+
+            <!-- Direita: Descrição, 4 bullets e CTA -->
+            <div class="gallery-info-col">
+              <div class="gallery-niche-head">
+                <span class="gallery-niche-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                    <path d="M4 9.5L5.8 4.5H18.2L20 9.5M4 9.5H20M4 9.5V19.5H20V9.5M9.5 19.5V14H14.5V19.5" stroke="#1B57FF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </span>
+                <h3 class="gallery-niche-title" id="gallery-title">Vitrine para Moda e Calçados</h3>
+              </div>
+
+              <p class="gallery-niche-sub" id="gallery-sub">
+                Fluxo limpo que destaca variações, numeração e agiliza compras de fim de ano.
+              </p>
+
+              <ul class="gallery-bullets" id="gallery-bullets">
+                <!-- Atualizado via app.js -->
+              </ul>
+
+              <div class="gallery-card-actions">
+                <a
+                  class="btn-volt"
+                  id="gallery-cta"
+                  href="https://wa.me/5562992970396"
+                  data-wa-cta="galeria"
+                  data-wa-message="Olá! Vi o modelo de Moda &amp; Calçados da FocusUp e quero agendar uma demonstração da arquitetura para minha operação."
+                >
+                  <span>Quero essa arquitetura na minha empresa</span>
+                  <span class="btn-volt-circle" aria-hidden="true">→</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <button
+            type="button"
+            class="gallery-arrow gallery-arrow-next"
+            id="gallery-next"
+            aria-label="Ver próxima vitrine"
+          >
+            →
+          </button>
+        </div>
+      </div>
+
+      <!-- Abas / seletores dos 4 segmentos multi-nichos -->
+      <div class="container">
+        <div class="gallery-tabs" role="tablist" aria-label="Segmentos de vitrines da FocusUp">
+          <button type="button" class="gallery-tab is-active" role="tab" aria-selected="true" data-gallery-idx="0">
+            Moda &amp; Calçados
+          </button>
+          <button type="button" class="gallery-tab" role="tab" aria-selected="false" data-gallery-idx="1">
+            Beleza &amp; Perfumes
+          </button>
+          <button type="button" class="gallery-tab" role="tab" aria-selected="false" data-gallery-idx="2">
+            Importados &amp; Eletrônicos
+          </button>
+          <button type="button" class="gallery-tab" role="tab" aria-selected="false" data-gallery-idx="3">
+            Varejo &amp; Atacarejo
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         SEÇÃO 7 · CLARA SUAVE 04 / CENTRAL CRM DE RECOMPRA
+    ================================================================ -->
+    <section class="section-tint section-crm" id="crm">
+      <div class="section-arcs section-arcs-light" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-head-center">
+          <p class="kicker kicker-blue">04 / CENTRAL CRM DE RECOMPRA</p>
+          <h2 class="section-title">
+            Venda no pico hoje.<br />
+            <span class="accent-light">Recompra o ano inteiro.</span>
+          </h2>
+          <p class="section-sub section-sub-center">
+            Todo contato que passa pela vitrine ou chama no WhatsApp entra organizado na Central CRM. Em janeiro e nos meses seguintes, sua empresa reativa quem já confia na marca sem depender apenas de tráfego pago.
+          </p>
+        </div>
+
+        <!-- Janela estilo macOS com sidebar #081124 + Toast flutuante estilo WhatsApp -->
+        <div class="crm-window-stage">
+          <!-- Toast flutuante estilo WhatsApp -->
+          <div class="crm-floating-toast" aria-label="Notificação ilustrativa de pedido pago">
+            <span class="crm-wa-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                <path d="M12 21C16.97 21 21 16.97 21 12C21 7.03 16.97 3 12 3C7.03 3 3 7.03 3 12C3 13.71 3.48 15.31 4.31 16.67L3.25 20.75L7.45 19.73C8.79 20.53 10.34 21 12 21Z" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round" />
+                <path d="M9.5 9.6C9.5 9.6 10.3 12.1 12.2 13.4C13.6 14.3 14.8 14.5 14.8 14.5" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" />
+              </svg>
+            </span>
+            <div>
+              <strong>Novo pedido pago · R$ 249,00</strong>
+              <span>Vitrine + PIX automático</span>
+            </div>
+          </div>
+
+          <div class="crm-window" aria-label="Prévia ilustrativa da Central CRM FocusUp">
+            <div class="crm-window-bar">
+              <div class="mac-dots" aria-hidden="true">
+                <span class="mac-dot-red"></span>
+                <span class="mac-dot-yellow"></span>
+                <span class="mac-dot-green"></span>
+              </div>
+              <span class="crm-window-title">Painel comercial · Central CRM FocusUp</span>
+              <span class="crm-example-pill">Exemplo ilustrativo</span>
+            </div>
+
+            <div class="crm-window-body">
+              <aside class="crm-sidebar" aria-hidden="true">
+                <div class="crm-brand-row">
+                  <img src="./assets/logo-focusup-icon.svg" alt="" width="26" height="26" loading="eager" />
+                  <div>
+                    <strong>FocusUp</strong>
+                    <span>Sua Operação</span>
+                  </div>
+                </div>
+
+                <span class="crm-nav-label">Navegação</span>
+                <ul class="crm-nav-list">
+                  <li class="is-active">Início</li>
+                  <li>Pedidos</li>
+                  <li>Clientes</li>
+                  <li>Vitrine Digital</li>
+                  <li>Agente IA 24h</li>
+                  <li>Campanhas CRM</li>
+                </ul>
+              </aside>
+
+              <div class="crm-main">
+                <div class="crm-main-head">
+                  <div>
+                    <strong>Painel de Operação · Pico e Recompra</strong>
+                    <span>Funil atualizado automaticamente pelos pedidos da Vitrine e do WhatsApp</span>
+                  </div>
+                  <span class="crm-status-pill">Agente IA ativo</span>
+                </div>
+
+                <div class="crm-banner-strip">
+                  <div>
+                    <span class="crm-banner-kicker">CAMPANHA PROGRAMADA</span>
+                    <h4>Reativação de janeiro pronta para a base de dezembro</h4>
+                    <p>Todos os clientes que compraram ou pediram orçamento ficam segmentados por interesse e status.</p>
+                  </div>
+                  <span class="crm-banner-chip">Base proprietária</span>
+                </div>
+
+                <div class="crm-funnel-grid">
+                  <div class="crm-funnel-col">
+                    <span class="funnel-label">Novo contato</span>
+                    <strong>Atendido 24h</strong>
+                    <span class="funnel-sub">Dúvidas de anúncios e Stories respondidas na hora</span>
+                  </div>
+                  <div class="crm-funnel-col">
+                    <span class="funnel-label">Aguardando PIX</span>
+                    <strong>Follow-up ativo</strong>
+                    <span class="funnel-sub">Recuperação automática de pedido parado</span>
+                  </div>
+                  <div class="crm-funnel-col is-paid">
+                    <span class="funnel-label">Pedido pago</span>
+                    <strong>Pronto para envio</strong>
+                    <span class="funnel-sub">Encaminhado para motoboy, envio ou retirada</span>
+                  </div>
+                  <div class="crm-funnel-col">
+                    <span class="funnel-label">Base Recompra</span>
+                    <strong>Ciclo seguinte</strong>
+                    <span class="funnel-sub">Campanha direta sem recomprar anúncio</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 6 cards limpos (grade 3x2) -->
+        <div class="crm-cards-grid">
+          <article class="crm-feature-card">
+            <h3>Pedidos por status</h3>
+            <p>Enxergue em segundos quem iniciou contato, quem aguarda PIX e quem já confirmou pagamento.</p>
+          </article>
+
+          <article class="crm-feature-card">
+            <h3>Histórico centralizado</h3>
+            <p>Cada conversa e cada pedido ficam salvos em painel único, fora do improviso de celulares soltos.</p>
+          </article>
+
+          <article class="crm-feature-card">
+            <h3>Recuperação de PIX pendente</h3>
+            <p>Acompanhamento automático para retomar quem montou o pedido e pausou antes de pagar.</p>
+          </article>
+
+          <article class="crm-feature-card">
+            <h3>Campanhas para a base própria</h3>
+            <p>Ative recompra em janeiro, reposições sazonais e novos lançamentos direto no WhatsApp.</p>
+          </article>
+
+          <article class="crm-feature-card">
+            <h3>Indicadores da operação</h3>
+            <p>Monitore atendimentos fora do expediente, volume de pedidos recebidos e crescimento da base.</p>
+          </article>
+
+          <article class="crm-feature-card">
+            <h3>Link e QR Code prontos</h3>
+            <p>Publique na bio do Instagram, em campanhas pagas, nos Stories e no balcão físico.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         SEÇÃO 8 · OFERTA E PLANOS (ANCORAGEM MULTICOMPONENTE + 4 PÍLULAS)
+    ================================================================ -->
+    <section class="section-offer" id="planos">
+      <div class="section-arcs section-arcs-light" aria-hidden="true"></div>
+      <div class="container">
+        <div class="offer-layout">
+          <!-- Coluna Esquerda: Impacto tipográfico em 3 linhas -->
+          <div class="offer-intro">
+            <p class="kicker kicker-blue">PLANOS DE OPERAÇÃO CONTÍNUA</p>
+            <h2 class="offer-headline">
+              A gente projeta.<br />
+              A gente ativa.<br />
+              <span class="accent-light">Sua empresa vende.</span>
+            </h2>
+            <p class="offer-sub">
+              Sem comissão por pedido e sem projeto que se arrasta por meses. Uma fração do custo de ampliar folha salarial, no ar em 48h para capturar o pico de dezembro.
+            </p>
+            <div class="offer-slots-note">
+              <span class="slots-dot" aria-hidden="true"></span>
+              <span>
+                Implantação assistida limitada a <strong data-bind="weeklySlots">5</strong> operações por semana em dezembro para garantir o prazo de 48h.
+              </span>
+            </div>
+          </div>
+
+          <!-- Coluna Direita: 2 planos brancos limpos -->
+          <div class="plans-grid">
+            <!-- Plano 1: Essencial -->
+            <article class="plan-card">
+              <span class="plan-pill-badge">Vitrine inclusa na arquitetura</span>
+              <h3 class="plan-title">Essencial</h3>
+              <p class="plan-desc">Infraestrutura enxuta para sair do atendimento manual e fechar pedidos 24h no WhatsApp.</p>
+
+              <div class="plan-price-row">
+                <strong class="plan-price" data-bind="essencialPrice">R$ 197</strong>
+                <span class="plan-period">/mês</span>
+              </div>
+
+              <ul class="plan-list">
+                <li>Arquitetura de Vitrine Digital com a identidade da sua marca + hospedagem</li>
+                <li>Cadastro inicial de até <strong>30 produtos campeões</strong> feito pela nossa equipe em 48h</li>
+                <li>Agente IA 24h no WhatsApp (1 número) com envio automático de PIX</li>
+                <li>Central CRM para gestão de clientes e pedidos (até 2 acessos)</li>
+                <li>Autonomia total para atualizar preços e catálogo quando quiser</li>
+              </ul>
+
+              <div class="plan-cta-block">
+                <a
+                  class="btn-plan-outline"
+                  href="https://wa.me/5562992970396"
+                  data-wa-cta="plano-essencial"
+                  data-wa-plan="essencial"
+                >
+                  Solicitar Plano Essencial
+                </a>
+                <span class="plan-guarantee">Garantia operacional de 7 dias</span>
+              </div>
+            </article>
+
+            <!-- Plano 2: Completo (Mais escolhido) -->
+            <article class="plan-card plan-card-featured">
+              <div class="plan-top-badges">
+                <span class="plan-pill-badge plan-pill-badge-blue">Arquitetura completa + Estúdio IA</span>
+                <span class="plan-most-chosen">Mais escolhido</span>
+              </div>
+              <h3 class="plan-title">Completo</h3>
+              <p class="plan-desc">Estrutura completa para capturar o pico de dezembro e gerar recompra consistente em janeiro.</p>
+
+              <div class="plan-price-row">
+                <strong class="plan-price" data-bind="completoPrice">R$ 347</strong>
+                <span class="plan-period">/mês</span>
+              </div>
+
+              <ul class="plan-list">
+                <li>Tudo do plano Essencial com <strong>prioridade na fila de implantação em 48h</strong></li>
+                <li>Cadastro inicial de até <strong>70 produtos campeões</strong> feito pela nossa equipe</li>
+                <li><strong>Acelerador Visual com IA</strong> integrado nas imagens dos itens campeões</li>
+                <li>Vitrines temáticas sazonais (Dezembro e campanhas de recompra)</li>
+                <li>Central CRM (até 4 acessos) + até <strong>2 campanhas guiadas por mês</strong></li>
+                <li>Calibração mensal das respostas e fluxos do agente IA</li>
+              </ul>
+
+              <div class="plan-cta-block">
+                <a
+                  class="btn-volt btn-volt-full"
+                  href="https://wa.me/5562992970396"
+                  data-wa-cta="plano-completo"
+                  data-wa-plan="completo"
+                >
+                  <span>Solicitar Plano Completo</span>
+                  <span class="btn-volt-circle" aria-hidden="true">→</span>
+                </a>
+                <span class="plan-guarantee">
+                  <svg width="14" height="14" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                    <path d="M10 2.5L16.5 5V10C16.5 13.8 13.7 16.9 10 18C6.3 16.9 3.5 13.8 3.5 10V5L10 2.5Z" stroke="#1B57FF" stroke-width="1.6" stroke-linejoin="round" />
+                    <path d="M7.4 10.2L9.2 12L12.8 8.3" stroke="#1B57FF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                  Garantia operacional de 7 dias
+                </span>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Caixa de transparência de engenharia e setup abaixo dos planos -->
+        <div class="transparency-strip">
+          <p>
+            <strong>Condição de engenharia e implantação:</strong> o valor avulso de arquitetura e setup em 48h é de <strong data-bind="essencialSetupRef">R$ 497</strong> no Essencial ou <strong data-bind="completoSetupRef">R$ 697</strong> no Completo. Nos planos de operação contínua em ciclo trimestral (3 meses), a FocusUp absorve integralmente essa taxa de setup e mantém a Vitrine Digital inclusa na assinatura, pois a recorrência operacional remunera a configuração inicial. Prefere contratar sem compromisso de ciclo? Basta optar pela implantação avulsa e encerrar quando quiser com 15 dias de aviso prévio. A base de contatos e o histórico comercial pertencem sempre à sua empresa.
+          </p>
+        </div>
+
+        <!-- 4 pílulas brancas de entregáveis (assinatura Bcommercy) -->
+        <div class="essentials-wrap">
+          <p class="essentials-kicker">PADRÃO OPERACIONAL FOCUSUP</p>
+          <div class="essentials-pills">
+            <div class="essential-pill">
+              <span class="essential-check" aria-hidden="true">✓</span>
+              <span>Implantação em até 48h</span>
+            </div>
+            <div class="essential-pill">
+              <span class="essential-check" aria-hidden="true">✓</span>
+              <span>Zero comissão por venda</span>
+            </div>
+            <div class="essential-pill">
+              <span class="essential-check" aria-hidden="true">✓</span>
+              <span>Garantia operacional de 7 dias</span>
+            </div>
+            <div class="essential-pill">
+              <span class="essential-check" aria-hidden="true">✓</span>
+              <span>Suporte técnico no WhatsApp</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         SEÇÃO 9 · FAQ EM 2 COLUNAS (BRANCO PURO)
+    ================================================================ -->
+    <section class="section-white section-faq" id="duvidas">
+      <div class="container faq-grid">
+        <div class="faq-left">
+          <p class="kicker kicker-blue">DÚVIDAS DIRETAS</p>
+          <h2 class="section-title">
+            Perguntas técnicas.<br />
+            <span class="accent-light">Respostas objetivas.</span>
+          </h2>
+          <p class="faq-support">
+            Ficou com alguma dúvida sobre a sua operação?
+            <a
+              href="https://wa.me/5562992970396"
+              data-wa-cta="faq"
+              data-wa-message="Olá! Tenho uma dúvida técnica sobre a arquitetura da FocusUp para minha empresa."
+            >
+              Fale direto com nossa equipe no WhatsApp.
+            </a>
+          </p>
+        </div>
+
+        <div class="faq-right">
+          <details class="faq-item" open>
+            <summary>
+              <span>Qual a diferença da FocusUp para um catálogo digital comum?</span>
+              <span class="faq-plus" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>
+                Um catálogo comum apenas lista produtos e joga o comprador num WhatsApp manual. Se o pedido chegar às 22h ou no domingo, a intenção de compra esfria. A FocusUp entrega uma arquitetura integrada na mensalidade: Vitrine Digital inclusa, agente IA 24h que responde dúvidas e envia o PIX na hora e Central CRM para recompra recorrente.
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>Em quanto tempo minha operação entra no ar?</span>
+              <span class="faq-plus" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>
+                Em até 48 horas úteis após a confirmação do plano e o envio da identidade visual, das regras comerciais de entrega e dos primeiros produtos campeões.
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>O agente IA substitui minha equipe comercial ou deixa o atendimento mecânico?</span>
+              <span class="faq-plus" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>
+                Não. Ele absorve o volume repetitivo (preço, disponibilidade, variações, frete e cobrança PIX) em linguagem natural, sem menu travado de "digite 1". Quando o cliente precisa de negociação consultiva ou exceção de troca, sua equipe assume a conversa com 1 clique.
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>Preciso trocar o número oficial de WhatsApp da empresa?</span>
+              <span class="faq-plus" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>
+                Não. A operação roda conectada ao número que seus clientes já conhecem, sem quebrar o histórico comercial nem gerar ruído no atendimento.
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>Se eu encerrar a assinatura no futuro, o que acontece com meus dados?</span>
+              <span class="faq-plus" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>
+                A Vitrine Digital, o agente IA e a Central CRM operam na infraestrutura hospedada da FocusUp e permanecem ativos durante a assinatura. Já a base de contatos e o histórico de clientes pertencem 100% à sua empresa e podem ser exportados sempre que você solicitar.
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>Quais segmentos de empresa podem operar com a FocusUp?</span>
+              <span class="faq-plus" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>
+                Qualquer operação comercial que recebe demanda e fecha pedidos pelo WhatsApp: moda e calçados, beleza e perfumes, importados e eletrônicos, varejo local e atacarejo com grade ou pedido mínimo. Nossa engenharia adapta a vitrine, as regras de frete e o roteiro do agente IA ao perfil de cada operação.
+              </p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         SEÇÃO 10 · CORTE ESCURO DRAMÁTICO (CTA FINAL)
+    ================================================================ -->
+    <section class="section-closing">
+      <div class="section-arcs section-arcs-dark" aria-hidden="true"></div>
+      <div class="container closing-inner">
+        <p class="kicker kicker-volt">TURMAS DE DEZEMBRO · IMPLANTAÇÃO EM 48H</p>
+        <h2 class="closing-title">
+          Dezembro não espera.<br />
+          <span class="accent-dark">Ative sua arquitetura hoje.</span>
+        </h2>
+        <p class="closing-sub">
+          Chame no WhatsApp, veja o sistema operando ao vivo no seu celular e reserve sua janela de implantação assistida enquanto há vaga disponível nesta semana.
+        </p>
+
+        <div class="closing-cta-wrap">
+          <a
+            class="btn-volt btn-volt-lg"
+            href="https://wa.me/5562992970396"
+            data-wa-cta="final"
+            data-wa-message="Olá! Quero ver a demonstração da arquitetura FocusUp no WhatsApp e verificar disponibilidade de implantação nesta semana."
+          >
+            <span>Ver demonstração no WhatsApp</span>
+            <span class="btn-volt-circle" aria-hidden="true">→</span>
+          </a>
+        </div>
+
+        <p class="closing-guarantee">
+          Engenharia e suporte direto · Garantia operacional de 7 dias · Zero comissão por venda
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Rodapé estruturado em 4 colunas -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col-brand">
+          <a class="brand-link brand-link-dark" href="#topo" aria-label="FocusUp, voltar ao início">
+            <img src="./assets/logo-focusup-icon.svg" alt="" aria-hidden="true" width="32" height="32" loading="eager" />
+            <span class="brand-wordmark brand-wordmark-dark">focus<strong>up</strong></span>
+          </a>
+          <p class="footer-desc">
+            Engenharia de sistemas comerciais autônomos: Vitrine Digital, Agente IA 24h no WhatsApp e Central CRM para empresas.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navegação</h4>
+          <a href="#como-funciona">Como funciona</a>
+          <a href="#robo-24h">Agente IA 24h</a>
+          <a href="#vitrines">Vitrines</a>
+          <a href="#crm">Central CRM</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>Planos e Dúvidas</h4>
+          <a href="#planos">Plano Essencial</a>
+          <a href="#planos">Plano Completo</a>
+          <a href="#duvidas">Dúvidas frequentes</a>
+          <a href="#planos">Garantia de 7 dias</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contato oficial</h4>
+          <a
+            href="https://wa.me/5562992970396"
+            data-wa-cta="footer"
+            data-wa-message="Olá! Vim pela página da FocusUp e quero conhecer a arquitetura de vendas 24h com IA."
+            id="footer-wa-link"
+          >
+            WhatsApp: (62) 99297-0396
+          </a>
+          <a
+            href="https://instagram.com/focusupsolucoes"
+            target="_blank"
+            rel="noopener noreferrer"
+            id="footer-ig-link"
+          >
+            Instagram: @focusupsolucoes
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 FocusUp Soluções. Todos os direitos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./config.js"></script>
+  <script src="./app.js" defer></script>
+</body>
+</html>
