@@ -225,11 +225,12 @@
       bannerTitle: "Coleção Festas e Fim de Ano",
       bannerSub: "Grade, cor e tamanho em 1 toque · PIX na hora",
       bannerThumb: "./assets/foto-depois-estudio.webp",
+      bannerThumbPos: "center 20%",
       cats: ["Vestidos", "Calçados", "Alfaiataria", "Presentes"],
       products: [
-        { name: "Vestido Linho Areia", price: "R$ 189,00", img: "./assets/foto-depois-estudio.webp", bg: "#F4EFE6", tag: "P M G" },
-        { name: "Tênis Couro Off-White", price: "R$ 329,00", bg: "linear-gradient(145deg, #E8EEF7, #D5DFEE)", tag: "35 ao 43" },
-        { name: "Conjunto Alfaiataria", price: "R$ 249,00", bg: "linear-gradient(145deg, #F3ECE2, #E6D8C3)", tag: "P ao GG" }
+        { name: "Vestido Linho Areia", price: "R$ 189,00", img: "./assets/foto-depois-estudio.webp", pos: "center 18%", bg: "#F4EFE6", tag: "P M G" },
+        { name: "Tênis Couro Off-White", price: "R$ 329,00", img: "./assets/prod-tenis-offwhite.webp", pos: "center center", bg: "#EEF2F7", tag: "35 ao 43" },
+        { name: "Conjunto Alfaiataria", price: "R$ 249,00", img: "./assets/prod-conjunto-alfaiataria.webp", pos: "center 16%", bg: "#F4EFE6", tag: "P ao GG" }
       ],
       title: "Vitrine para Moda e Calçados",
       sub: "Fluxo limpo que destaca variações, numeração e agiliza compras de fim de ano.",
@@ -248,11 +249,13 @@
       bannerBg: "linear-gradient(125deg, #1E1B4B 0%, #3730A3 100%)",
       bannerTitle: "Kits Presente e Fragrâncias",
       bannerSub: "Escolha volume e presenteie em 3 toques",
+      bannerThumb: "./assets/prod-perfume-oud.webp",
+      bannerThumbPos: "center center",
       cats: ["Perfumes", "Skincare", "Kits Presente", "Mais Vendidos"],
       products: [
-        { name: "Eau de Parfum Oud 100ml", price: "R$ 289,00", bg: "linear-gradient(145deg, #312E81, #1E1B4B)", lightTag: true, tag: "100ml" },
-        { name: "Kit Skincare Vitamina C", price: "R$ 198,00", bg: "linear-gradient(145deg, #FEF3C7, #FDE68A)", tag: "Combo" },
-        { name: "Body Splash Baunilha", price: "R$ 119,00", bg: "linear-gradient(145deg, #FCE7F3, #FBCFE8)", tag: "Presente" }
+        { name: "Eau de Parfum Oud 100ml", price: "R$ 289,00", img: "./assets/prod-perfume-oud.webp", pos: "center center", bg: "#14122B", tag: "100ml" },
+        { name: "Kit Skincare Vitamina C", price: "R$ 198,00", img: "./assets/prod-skincare-vitc.webp", pos: "center center", bg: "#FDF7EB", tag: "Combo" },
+        { name: "Body Splash Baunilha", price: "R$ 119,00", img: "./assets/prod-body-splash.webp", pos: "center center", bg: "#FAF0F4", tag: "Presente" }
       ],
       title: "Vitrine para Beleza e Perfumes",
       sub: "Vitrine consultiva para kits, fragrâncias e reposição recorrente de clientes.",
@@ -271,11 +274,13 @@
       bannerBg: "linear-gradient(125deg, #0A1633 0%, #1B3A7A 100%)",
       bannerTitle: "Pronta Entrega e Garantia",
       bannerSub: "Especificação clara e reserva via PIX",
+      bannerThumb: "./assets/prod-fone-anc.webp",
+      bannerThumbPos: "center center",
       cats: ["Smartphones", "Áudio", "Acessórios", "Pronta Entrega"],
       products: [
-        { name: "Fone ANC Pro Bluetooth", price: "R$ 349,00", bg: "linear-gradient(145deg, #1E293B, #0F172A)", lightTag: true, tag: "Garantia" },
-        { name: "Smartwatch Série Fit", price: "R$ 489,00", bg: "linear-gradient(145deg, #DBEAFE, #BFDBFE)", tag: "Lacrado" },
-        { name: "Carregador MagSafe 20W", price: "R$ 139,00", bg: "linear-gradient(145deg, #E2E8F0, #CBD5E1)", tag: "Envio hoje" }
+        { name: "Fone ANC Pro Bluetooth", price: "R$ 349,00", img: "./assets/prod-fone-anc.webp", pos: "center center", bg: "#111C33", tag: "Garantia" },
+        { name: "Smartwatch Série Fit", price: "R$ 489,00", img: "./assets/prod-smartwatch-fit.webp", pos: "center center", bg: "#EBF3FF", tag: "Lacrado" },
+        { name: "Carregador MagSafe 20W", price: "R$ 139,00", img: "./assets/prod-carregador-magsafe.webp", pos: "center center", bg: "#EDF1F7", tag: "Envio hoje" }
       ],
       title: "Vitrine para Importados e Eletrônicos",
       sub: "Especificações organizadas para quem exige confiança antes de fazer o PIX.",
@@ -294,11 +299,13 @@
       bannerBg: "linear-gradient(125deg, #0C1A38 0%, #1B57FF 100%)",
       bannerTitle: "Giro Rápido · Varejo e Grade",
       bannerSub: "Atendimento 24h para revendedores e pedidos em volume",
+      bannerThumb: "./assets/prod-combo-revenda.webp",
+      bannerThumbPos: "center center",
       cats: ["Pedido Mínimo", "Caixas Fechadas", "Reposição", "Lançamentos"],
       products: [
-        { name: "Combo Revenda 6 un.", price: "R$ 690,00", bg: "linear-gradient(145deg, #E0E7FF, #C7D2FE)", tag: "R$ 115/un" },
-        { name: "Kit Lojista 10 un.", price: "R$ 840,00", bg: "linear-gradient(145deg, #DCFCE7, #BBF7D0)", tag: "Atacado" },
-        { name: "Lote Pronta Entrega", price: "R$ 795,00", bg: "linear-gradient(145deg, #F1F5F9, #CBD5E1)", tag: "Despacho 24h" }
+        { name: "Combo Revenda 6 un.", price: "R$ 690,00", img: "./assets/prod-combo-revenda.webp", pos: "center center", bg: "#EEF2FF", tag: "R$ 115/un" },
+        { name: "Kit Lojista 10 un.", price: "R$ 840,00", img: "./assets/prod-kit-lojista.webp", pos: "center center", bg: "#ECF8F1", tag: "Atacado" },
+        { name: "Lote Pronta Entrega", price: "R$ 795,00", img: "./assets/prod-lote-entrega.webp", pos: "center center", bg: "#F1F5F9", tag: "Despacho 24h" }
       ],
       title: "Vitrine para Varejo e Atacarejo",
       sub: "Projetada para alto volume de pedidos e revendedores que compram fora do horário.",
@@ -351,8 +358,9 @@
     }
 
     if (vitrineMock) {
+      var thumbPos = item.bannerThumbPos ? ' style="object-position:' + item.bannerThumbPos + '"' : "";
       var thumbHtml = item.bannerThumb
-        ? '<img class="vm-hero-thumb" src="' + item.bannerThumb + '" alt="" aria-hidden="true" width="64" height="78" />'
+        ? '<img class="vm-hero-thumb" src="' + item.bannerThumb + '" alt="" aria-hidden="true" width="64" height="76"' + thumbPos + ' loading="eager" decoding="async" />'
         : "";
       var catsHtml = item.cats
         .map(function (c) {
@@ -361,8 +369,10 @@
         .join("");
       var prodsHtml = item.products
         .map(function (p) {
+          var posStyle = p.pos ? ' style="object-position:' + p.pos + '"' : "";
+          var tagPill = p.tag ? '<span class="vm-swatch-tag">' + escapeHtml(p.tag) + "</span>" : "";
           var swatchInner = p.img
-            ? '<img src="' + p.img + '" alt="" aria-hidden="true" />'
+            ? '<img src="' + p.img + '" alt="' + escapeHtml(p.name) + '"' + posStyle + ' loading="eager" decoding="async" />' + tagPill
             : '<span style="' + (p.lightTag ? "color:#FFFFFF;" : "") + '">' + escapeHtml(p.tag) + "</span>";
           return (
             '<div class="vm-prod">' +
