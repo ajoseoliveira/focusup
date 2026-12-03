@@ -8,7 +8,7 @@ window.FOCUSUP_CONFIG = {
   brandName: "FocusUp",
 
   // WhatsApp oficial da FocusUp (DDI + DDD + número, apenas dígitos)
-  whatsappNumber: "5562992970396",
+  whatsappNumber: "5562982498066",
 
   // Perfil oficial do Instagram
   instagramHandle: "@focusupsolucoes",

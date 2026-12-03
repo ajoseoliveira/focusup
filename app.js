@@ -9,7 +9,7 @@
   var rawCfg = window.FOCUSUP_CONFIG || {};
   var cfg = {
     brandName: String(rawCfg.brandName || "FocusUp").trim(),
-    whatsappNumber: String(rawCfg.whatsappNumber || "5562992970396").replace(/\D+/g, ""),
+    whatsappNumber: String(rawCfg.whatsappNumber || "5562982498066").replace(/\D+/g, ""),
     instagramHandle: String(rawCfg.instagramHandle || "@focusupsolucoes").trim(),
     instagramUrl: String(rawCfg.instagramUrl || "https://instagram.com/focusupsolucoes").trim(),
     vitrineDemoUrl: String(rawCfg.vitrineDemoUrl || "").trim(),
